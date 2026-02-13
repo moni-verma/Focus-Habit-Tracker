@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #222;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.page {
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.auth-container {
+  max-width: 300px;
+  margin: 100px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.link {
+  color: blue;
+  cursor: pointer;
+}
+.progress-bar {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 10px;
+  background: #4caf50;
+}
+.page-title {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #1f2933, #111827);
+  color: #e5e7eb;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.stat-title {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.stat-value {
+  font-size: 26px;
+  margin: 6px 0;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 12px;
+}
+
+.panel {
+  background: white;
+  padding: 14px;
+  border-radius: 12px;
+}
+
+.activity-item {
+  border-bottom: 1px solid #eee;
+  padding: 6px 0;
+}
+
+.activity-date {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.good { color: #16a34a; }
+.ok { color: #2563eb; }
+.warn { color: #dc2626; }
+.muted { color: #6b7280; }
+
+.timer {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.btn-row button {
+  margin-right: 8px;
+}
